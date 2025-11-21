@@ -1,0 +1,266 @@
+[
+  {
+    "mot": "Blockchain",
+    "def": "A decentralized digital ledger where transactions are recorded across many computers."
+  },
+  {
+    "mot": "Decentralized ledger",
+    "def": "A record of data shared and maintained by multiple participants instead of a single authority."
+  },
+  {
+    "mot": "Distributed database",
+    "def": "A database stored on many computers at once."
+  },
+  {
+    "mot": "Node",
+    "def": "A computer that participates in the blockchain network."
+  },
+  {
+    "mot": "Transaction",
+    "def": "A record of a transfer or action on the blockchain."
+  },
+  {
+    "mot": "Block",
+    "def": "A data unit containing transactions."
+  },
+  {
+    "mot": "Block hash",
+    "def": "A unique digital fingerprint created from a block\u2019s data."
+  },
+  {
+    "mot": "Previous block hash",
+    "def": "A link that connects a block to the block before it."
+  },
+  {
+    "mot": "Immutable",
+    "def": "Cannot be altered or changed after being recorded."
+  },
+  {
+    "mot": "Timestamp",
+    "def": "A record of the exact time an event happened."
+  },
+  {
+    "mot": "Cryptography",
+    "def": "Techniques for securing data through mathematical algorithms."
+  },
+  {
+    "mot": "Tamper-proof",
+    "def": "Impossible or extremely hard to alter without detection."
+  },
+  {
+    "mot": "To tamper with",
+    "def": "To secretly modify or damage something."
+  },
+  {
+    "mot": "To falsify",
+    "def": "To change or fake something illegally."
+  },
+  {
+    "mot": "Consensus mechanism",
+    "def": "A method used by a blockchain to agree on valid transactions."
+  },
+  {
+    "mot": "Digital fingerprint",
+    "def": "A unique identifier generated from data (a hash)."
+  },
+  {
+    "mot": "Memory pool",
+    "def": "A waiting area for unconfirmed transactions."
+  },
+  {
+    "mot": "Nonce",
+    "def": "A number used once in mining to find a valid hash."
+  },
+  {
+    "mot": "Difficulty target",
+    "def": "The level of difficulty miners must reach to validate a block."
+  },
+  {
+    "mot": "Propagation",
+    "def": "The process of sending a new block to all nodes."
+  },
+  {
+    "mot": "Verification",
+    "def": "Checking if a block or transaction is valid."
+  },
+  {
+    "mot": "Miner",
+    "def": "A person or machine that validates transactions through computation."
+  },
+  {
+    "mot": "Proof of Work",
+    "def": "A consensus system where miners solve difficult calculations."
+  },
+  {
+    "mot": "Cryptographic puzzle",
+    "def": "A complex mathematical challenge miners must solve."
+  },
+  {
+    "mot": "Hashing",
+    "def": "Converting data into a fixed-length digital fingerprint."
+  },
+  {
+    "mot": "ASIC hardware",
+    "def": "Highly specialized computers designed for mining."
+  },
+  {
+    "mot": "Energy consumption",
+    "def": "Amount of electrical power used."
+  },
+  {
+    "mot": "Block reward",
+    "def": "Newly created coins given to a miner for finding a valid block."
+  },
+  {
+    "mot": "Transaction fees",
+    "def": "Fees paid by users for including their transactions in a block."
+  },
+  {
+    "mot": "Hash power",
+    "def": "Total computing power of the mining network."
+  },
+  {
+    "mot": "Proof of Stake",
+    "def": "A system where validators are chosen based on the amount they stake."
+  },
+  {
+    "mot": "Validator",
+    "def": "A participant who verifies and proposes new blocks."
+  },
+  {
+    "mot": "Staking",
+    "def": "Locking up cryptocurrency as collateral to support the network."
+  },
+  {
+    "mot": "Stake",
+    "def": "The amount of cryptocurrency locked by a validator."
+  },
+  {
+    "mot": "Attestation",
+    "def": "A validator\u2019s confirmation that a block is valid."
+  },
+  {
+    "mot": "Slashing",
+    "def": "Penalty where a validator loses part of their stake for dishonest behavior."
+  },
+  {
+    "mot": "Staking rewards",
+    "def": "Earnings validators receive for participating."
+  },
+  {
+    "mot": "Stake-weighted lottery",
+    "def": "A random selection system where chances increase with more stake."
+  },
+  {
+    "mot": "To verify",
+    "def": "To check if something is correct."
+  },
+  {
+    "mot": "To validate",
+    "def": "To approve as accurate or legitimate."
+  },
+  {
+    "mot": "To broadcast",
+    "def": "To send data to all network participants."
+  },
+  {
+    "mot": "To propose a block",
+    "def": "To suggest a new block for inclusion."
+  },
+  {
+    "mot": "To lock up funds",
+    "def": "To keep money unavailable for use (for staking)."
+  },
+  {
+    "mot": "To incentivize",
+    "def": "To encourage someone through rewards."
+  },
+  {
+    "mot": "To secure",
+    "def": "To protect against threats."
+  },
+  {
+    "mot": "To manipulate",
+    "def": "To unfairly influence or alter something."
+  },
+  {
+    "mot": "To alter",
+    "def": "To change something."
+  },
+  {
+    "mot": "To gather",
+    "def": "To collect."
+  },
+  {
+    "mot": "To bundle",
+    "def": "To group together."
+  },
+  {
+    "mot": "To double-spend",
+    "def": "To spend the same cryptocurrency twice."
+  },
+  {
+    "mot": "Peer-to-peer transactions",
+    "def": "Direct exchanges between users without intermediaries."
+  },
+  {
+    "mot": "Trusted third party",
+    "def": "An authority that ensures trust (e.g., a bank)."
+  },
+  {
+    "mot": "Energy-guzzling",
+    "def": "Consuming a lot of energy."
+  },
+  {
+    "mot": "Secure storage",
+    "def": "Safely storing digital assets."
+  },
+  {
+    "mot": "Cold wallet",
+    "def": "A cryptocurrency wallet kept offline."
+  },
+  {
+    "mot": "Private key",
+    "def": "A secret code that gives access to your funds."
+  },
+  {
+    "mot": "Hardware wallet",
+    "def": "A physical device (like a USB) storing private keys."
+  },
+  {
+    "mot": "Paper wallet",
+    "def": "A printed QR code storing keys."
+  },
+  {
+    "mot": "Offline generation",
+    "def": "Creating private keys without internet access."
+  },
+  {
+    "mot": "Remote attack",
+    "def": "An online hacking attempt."
+  },
+  {
+    "mot": "Hot wallet",
+    "def": "A wallet connected to the internet."
+  },
+  {
+    "mot": "Instead of",
+    "def": "In place of."
+  },
+  {
+    "mot": "Tough",
+    "def": "Difficult."
+  },
+  {
+    "mot": "Thought",
+    "def": "Past tense of 'think'."
+  },
+  {
+    "mot": "Though",
+    "def": "However."
+  },
+  {
+    "mot": "Through",
+    "def": "By means of; across."
+  }
+]

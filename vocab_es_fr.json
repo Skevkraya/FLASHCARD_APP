@@ -1,0 +1,210 @@
+[
+  {
+    "mot": "hola",
+    "def": "bonjour"
+  },
+  {
+    "mot": "adiós",
+    "def": "au revoir"
+  },
+  {
+    "mot": "por favor",
+    "def": "s'il vous plaît"
+  },
+  {
+    "mot": "gracias",
+    "def": "merci"
+  },
+  {
+    "mot": "de nada",
+    "def": "de rien"
+  },
+  {
+    "mot": "sí",
+    "def": "oui"
+  },
+  {
+    "mot": "no",
+    "def": "non"
+  },
+  {
+    "mot": "¿cómo estás?",
+    "def": "comment vas-tu ?"
+  },
+  {
+    "mot": "bien",
+    "def": "bien"
+  },
+  {
+    "mot": "mal",
+    "def": "mal"
+  },
+  {
+    "mot": "más o menos",
+    "def": "plus ou moins"
+  },
+  {
+    "mot": "¿qué tal?",
+    "def": "ça va ?"
+  },
+  {
+    "mot": "perdón",
+    "def": "pardon"
+  },
+  {
+    "mot": "lo siento",
+    "def": "je suis désolé"
+  },
+  {
+    "mot": "salud",
+    "def": "santé"
+  },
+  {
+    "mot": "hombre",
+    "def": "homme"
+  },
+  {
+    "mot": "mujer",
+    "def": "femme"
+  },
+  {
+    "mot": "niño",
+    "def": "garçon"
+  },
+  {
+    "mot": "niña",
+    "def": "fille"
+  },
+  {
+    "mot": "amigo",
+    "def": "ami"
+  },
+  {
+    "mot": "amiga",
+    "def": "amie"
+  },
+  {
+    "mot": "familia",
+    "def": "famille"
+  },
+  {
+    "mot": "casa",
+    "def": "maison"
+  },
+  {
+    "mot": "escuela",
+    "def": "école"
+  },
+  {
+    "mot": "libro",
+    "def": "livre"
+  },
+  {
+    "mot": "comida",
+    "def": "nourriture"
+  },
+  {
+    "mot": "agua",
+    "def": "eau"
+  },
+  {
+    "mot": "pan",
+    "def": "pain"
+  },
+  {
+    "mot": "leche",
+    "def": "lait"
+  },
+  {
+    "mot": "café",
+    "def": "café"
+  },
+  {
+    "mot": "té",
+    "def": "thé"
+  },
+  {
+    "mot": "manzana",
+    "def": "pomme"
+  },
+  {
+    "mot": "coche",
+    "def": "voiture"
+  },
+  {
+    "mot": "trabajo",
+    "def": "travail"
+  },
+  {
+    "mot": "dinero",
+    "def": "argent"
+  },
+  {
+    "mot": "tiempo",
+    "def": "temps"
+  },
+  {
+    "mot": "día",
+    "def": "jour"
+  },
+  {
+    "mot": "noche",
+    "def": "nuit"
+  },
+  {
+    "mot": "mañana",
+    "def": "matin / demain"
+  },
+  {
+    "mot": "ayer",
+    "def": "hier"
+  },
+  {
+    "mot": "hoy",
+    "def": "aujourd'hui"
+  },
+  {
+    "mot": "a veces",
+    "def": "parfois"
+  },
+  {
+    "mot": "siempre",
+    "def": "toujours"
+  },
+  {
+    "mot": "nunca",
+    "def": "jamais"
+  },
+  {
+    "mot": "aquí",
+    "def": "ici"
+  },
+  {
+    "mot": "allí",
+    "def": "là-bas"
+  },
+  {
+    "mot": "izquierda",
+    "def": "gauche"
+  },
+  {
+    "mot": "derecha",
+    "def": "droite"
+  },
+  {
+    "mot": "arriba",
+    "def": "en haut"
+  },
+  {
+    "mot": "abajo",
+    "def": "en bas"
+  },
+  {
+    "mot": "rápido",
+    "def": "rapide"
+  },
+  {
+    "mot": "lento",
+    "def": "lent"
+  }
+]

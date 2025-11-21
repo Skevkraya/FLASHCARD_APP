@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Flashcards – Multi JSON (2 pages + inversion)</title>
+<style>
+    body { font-family: Arial, sans-serif; text-align: center; padding: 20px; background: #f4f4f8; }
+
+    .page { display: none; }
+    .active { display: block; }
+
+    h1 { color: #2b4c7e; }
+
+    #card {
+        margin: 30px auto; padding: 40px; width: 80%; max-width: 500px;
+        background: white; border-radius: 12px; font-size: 1.4em;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1); cursor: pointer;
+    }
+
+    button {
+        padding: 12px 20px; margin: 10px;
+        border: none; border-radius: 8px;
+        background: #2b4c7e; color: white; cursor: pointer;
+    }
+    button:hover { background: #1d3454; }
+
+    #fileList { text-align: left; width: 300px; margin: 20px auto; }
+
+    .option-box { margin-top: 20px; font-size: 1.2em; }
+</style>
+</head>
+
+<body>
+
+<!-- 🔵 PAGE MENU -->
+<div id="menuPage" class="page active">
+    <h1>📁 Sélection des fichiers JSON</h1>
+    <button onclick="chooseFolder()">Choisir un dossier</button>
+
+    <div id="fileList"></div>
+
+    <div class="option-box">
+        <label>
+            <input type="checkbox" id="invertCB">
+            🔄 Inverser : afficher d'abord la définition
+        </label>
+    </div>
+
+    <button onclick="launchQuiz()">🚀 Lancer le quiz</button>
+</div>
+
+<!-- 🔴 PAGE QUIZ -->
+<div id="quizPage" class="page">
+    <h1>Flashcards – Quiz</h1>
+
+    <div id="card">Aucune carte chargée</div>
+    <button onclick="nextCard()">Carte suivante</button>
+    <br><br>
+    <button onclick="backToMenu()">⬅ Retour au menu</button>
+
+</div>
+
+<script>
+let allFiles = [];
+let flashcards = [];
+let index = 0;
+let showingDef = false;
+let invertMode = false;
+
+function showPage(pageId) {
+    document.querySelectorAll(".page").forEach(p => p.classList.remove("active"));
+    document.getElementById(pageId).classList.add("active");
+}
+
+/* --- Choix du dossier --- */
+async function chooseFolder() {
+    try {
+        const dirHandle = await window.showDirectoryPicker();
+        allFiles = [];
+
+        document.getElementById("fileList").innerHTML = "<h3>Fichiers trouvés :</h3>";
+
+        for await (const entry of dirHandle.values()) {
+            if (entry.kind === "file" && entry.name.endsWith(".json")) {
+                allFiles.push(entry);
+                document.getElementById("fileList").innerHTML += `
+                    <label>
+                        <input type="checkbox" value="${entry.name}">
+                        ${entry.name}
+                    </label><br>
+                `;
+            }
+        }
+
+        if (allFiles.length === 0) {
+            document.getElementById("fileList").innerHTML = "<p>Aucun fichier JSON trouvé.</p>";
+        }
+
+    } catch (e) {
+        alert("Impossible d’accéder au dossier.");
+        console.error(e);
+    }
+}
+
+/* --- Lancement du quiz --- */
+async function launchQuiz() {
+    flashcards = [];
+    const checkboxes = document.querySelectorAll("#fileList input:checked");
+
+    if (checkboxes.length === 0) {
+        alert("Sélectionne au moins un fichier JSON !");
+        return;
+    }
+
+    for (let cb of checkboxes) {
+        const fileEntry = allFiles.find(f => f.name === cb.value);
+        const file = await fileEntry.getFile();
+        const text = await file.text();
+        const json = JSON.parse(text);
+        flashcards = flashcards.concat(json);
+    }
+
+    invertMode = document.getElementById("invertCB").checked;
+
+    index = 0;
+    showingDef = false;
+    displayCard();
+
+    showPage("quizPage");
+}
+
+/* --- Affichage d'une carte --- */
+function displayCard() {
+    const item = flashcards[index];
+
+    if (!invertMode) {
+        card.textContent = item.mot;
+    } else {
+        card.textContent = item.def;
+    }
+}
+
+/* --- Interaction : clic pour basculer --- */
+const card = document.getElementById("card");
+
+card.addEventListener("click", () => {
+    if (!flashcards.length) return;
+
+    const item = flashcards[index];
+    showingDef = !showingDef;
+
+    if (!invertMode) {
+        card.textContent = showingDef ? item.def : item.mot;
+    } else {
+        card.textContent = showingDef ? item.mot : item.def;
+    }
+});
+
+/* --- Carte suivante --- */
+function nextCard() {
+    if (!flashcards.length) return;
+
+    index = Math.floor(Math.random() * flashcards.length);
+    showingDef = false;
+    displayCard();
+}
+
+/* --- Retour menu --- */
+function backToMenu() {
+    showPage("menuPage");
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,202 @@
+[
+  {
+    "mot": "ser",
+    "def": "être (essence, permanent)"
+  },
+  {
+    "mot": "estar",
+    "def": "être (état, situation temporaire)"
+  },
+  {
+    "mot": "tener",
+    "def": "avoir"
+  },
+  {
+    "mot": "hacer",
+    "def": "faire"
+  },
+  {
+    "mot": "poder",
+    "def": "pouvoir"
+  },
+  {
+    "mot": "ir",
+    "def": "aller"
+  },
+  {
+    "mot": "venir",
+    "def": "venir"
+  },
+  {
+    "mot": "decir",
+    "def": "dire"
+  },
+  {
+    "mot": "ver",
+    "def": "voir"
+  },
+  {
+    "mot": "dar",
+    "def": "donner"
+  },
+  {
+    "mot": "saber",
+    "def": "savoir"
+  },
+  {
+    "mot": "querer",
+    "def": "vouloir / aimer"
+  },
+  {
+    "mot": "llegar",
+    "def": "arriver"
+  },
+  {
+    "mot": "pasar",
+    "def": "passer"
+  },
+  {
+    "mot": "dejar",
+    "def": "laisser"
+  },
+  {
+    "mot": "seguir",
+    "def": "suivre / continuer"
+  },
+  {
+    "mot": "encontrar",
+    "def": "trouver"
+  },
+  {
+    "mot": "pensar",
+    "def": "penser"
+  },
+  {
+    "mot": "salir",
+    "def": "sortir"
+  },
+  {
+    "mot": "volver",
+    "def": "revenir"
+  },
+  {
+    "mot": "tomar",
+    "def": "prendre"
+  },
+  {
+    "mot": "conocer",
+    "def": "connaître"
+  },
+  {
+    "mot": "vivir",
+    "def": "vivre"
+  },
+  {
+    "mot": "sentir",
+    "def": "ressentir / sentir"
+  },
+  {
+    "mot": "trabajar",
+    "def": "travailler"
+  },
+  {
+    "mot": "hablar",
+    "def": "parler"
+  },
+  {
+    "mot": "llamar",
+    "def": "appeler"
+  },
+  {
+    "mot": "buscar",
+    "def": "chercher"
+  },
+  {
+    "mot": "entrar",
+    "def": "entrer"
+  },
+  {
+    "mot": "esperar",
+    "def": "attendre / espérer"
+  },
+  {
+    "mot": "comprar",
+    "def": "acheter"
+  },
+  {
+    "mot": "vender",
+    "def": "vendre"
+  },
+  {
+    "mot": "abrir",
+    "def": "ouvrir"
+  },
+  {
+    "mot": "cerrar",
+    "def": "fermer"
+  },
+  {
+    "mot": "comer",
+    "def": "manger"
+  },
+  {
+    "mot": "beber",
+    "def": "boire"
+  },
+  {
+    "mot": "escribir",
+    "def": "écrire"
+  },
+  {
+    "mot": "leer",
+    "def": "lire"
+  },
+  {
+    "mot": "jugar",
+    "def": "jouer"
+  },
+  {
+    "mot": "caminar",
+    "def": "marcher"
+  },
+  {
+    "mot": "correr",
+    "def": "courir"
+  },
+  {
+    "mot": "dormir",
+    "def": "dormir"
+  },
+  {
+    "mot": "despertar",
+    "def": "réveiller"
+  },
+  {
+    "mot": "empezar",
+    "def": "commencer"
+  },
+  {
+    "mot": "acabar",
+    "def": "terminer"
+  },
+  {
+    "mot": "ayudar",
+    "def": "aider"
+  },
+  {
+    "mot": "preguntar",
+    "def": "demander"
+  },
+  {
+    "mot": "contestar",
+    "def": "répondre"
+  },
+  {
+    "mot": "recordar",
+    "def": "se rappeler"
+  },
+  {
+    "mot": "olvidar",
+    "def": "oublier"
+  }
+]
